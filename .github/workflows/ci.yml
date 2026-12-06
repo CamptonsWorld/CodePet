@@ -1,0 +1,33 @@
+# The cheap checks, on every push and pull request: the chat's test in headless Chromium and the shell's config files.
+# About 3 minutes. The Windows installer is built only by installer.yml.
+name: CI
+
+on:
+  push:
+    branches: [main, 'claude/**', 'feat/**']
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Test tools
+        run: |
+          npm install --no-save --no-package-lock playwright@1
+          npx playwright install --with-deps chromium
+      - name: Config files are valid JSON
+        run: |
+          for f in app/src-tauri/tauri.conf.json app/src-tauri/capabilities/*.json app/ui/assets/pets/*.json package.json; do
+            node -e "JSON.parse(require('fs').readFileSync('$f','utf8'))" || { echo "Not valid JSON: $f"; exit 1; }
+          done
+      - name: Chat
+        run: node app/test/chat_test.js

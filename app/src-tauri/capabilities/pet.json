@@ -1,0 +1,18 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "pet",
+  "description": "Code Pet's two small windows (docs/CODE-PET-PLAN.md): the chat, and the pet alone (always on top, dragged by its picture). Bundled pages only. They may move, show, focus and close themselves and open each other; no shell, files, updater or sidecar.",
+  "windows": [
+    "pet",
+    "chat"
+  ],
+  "permissions": [
+    "core:default",
+    "core:window:allow-start-dragging",
+    "core:window:allow-close",
+    "core:window:allow-show",
+    "core:window:allow-set-focus",
+    "core:webview:allow-create-webview-window",
+    "core:window:allow-get-all-windows"
+  ]
+}

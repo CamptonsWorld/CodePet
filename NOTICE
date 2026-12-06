@@ -1,0 +1,23 @@
+Code Pet
+Copyright (c) 2026 CamptonsWorld and Code Pet contributors. MIT License (see LICENSE).
+
+-------------------------------------------------------------------------------
+TribeCode (https://github.com/CamptonsWorld/tribecode), MIT License, Copyright (c) 2026 CamptonsWorld and TribeCode
+contributors
+-------------------------------------------------------------------------------
+Code Pet grew out of TribeCode's desk pet. These files were copied from TribeCode on 2026-12-06 (main, 58304d2):
+app/ui/chat.* (was deskpet.*), app/ui/pixel/pixelportrait.js and pixelportrait-data.js (unchanged),
+app/ui/assets/pets/ (Nova and Lumina), app/ui/tokens.css, fonts.css, styles.css, motion.css,
+app/test/chat_test.js (was deskpet_test.js), app/src-tauri/capabilities/pet.json (was deskpet.json),
+and CAMPTON_PHILOSOPHY.md. Same owner, same license. The app icons in app/src-tauri/icons/ are drawn from Nova's
+portrait by app/ui/pixel/pixelportrait.js.
+
+-------------------------------------------------------------------------------
+Inter (https://rsms.me/inter), SIL Open Font License 1.1, Copyright (c) 2016 The Inter Project Authors
+-------------------------------------------------------------------------------
+Bundled in app/ui/assets/fonts/. License text: app/ui/assets/fonts/LICENSE-Inter.txt.
+
+-------------------------------------------------------------------------------
+Other desktop pets
+-------------------------------------------------------------------------------
+OpenPets, lil-buddy, Shimeji, VPet and Codex pets were looked at for patterns only. No code was copied.

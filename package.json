@@ -1,0 +1,17 @@
+{
+  "name": "codepet",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Code Pet: a desktop pet you chat with, that codes your apps, with a brain you already own",
+  "license": "MIT",
+  "scripts": {
+    "test": "node app/test/chat_test.js",
+    "shots": "node app/test/chat_test.js --shots docs/screenshots",
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}
